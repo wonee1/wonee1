@@ -135,6 +135,9 @@ GitHub Push부터 Docker 빌드, GKE 배포까지 이어지는 CI/CD 파이프�
 ![GitHub Streak](https://streak-stats.demolab.com?user=wonee1&theme=shades-of-purple&hide_border=true)
 
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=wonee1&theme=dracula&hide_border=true)
+<div align="center">
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=wonee1&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true&rank_icon=default)
+
+</div>
 
