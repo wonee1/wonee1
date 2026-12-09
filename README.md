@@ -113,31 +113,14 @@ GitHub Push부터 Docker 빌드, GKE 배포까지 이어지는 CI/CD 파이프�
 <a href="https://studycodinging.tistory.com/"><img src="https://img.shields.io/badge/Tistory-000000?style=for-the-badge&logo=Tistory&logoColor=white"></a> <img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white"/>
 
 
-
 ## Algorithm ✍️
 
----
-
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=akfkxkd)](https://solved.ac/akfkxkd/)  
-
-<!-- <div>
-  <img alt="stats" align="left" src="https://github-readme-stats.vercel.app/api?username=wonee1&show_icons=true&theme=holi" width = "49%" height="130%" />
-</div>
-<div>
-  <img height=200 align="left"src="https://github-readme-stats.vercel.app/api/top-langs/?username=wonee1&hide=c%23,powershell,Mathematica,Ruby,Objective-C,Objective-C%2b%2b,Cuda&title_color=61dafb&text_color=ffffff&icon_color=61dafb&bg_color=20232a&langs_count=8&layout=compact&border_color=61dafb&hide_border=true&size_weight=0.5&count_weight=0.5"/>
-</div> -->
-
----
-
+[![Solved.ac Profile](https://mazassumnida.wtf/api/v2/generate_badge?boj=akfkxkd)](https://solved.ac/akfkxkd/)
 
 ## GitHub Activity 📊
 
-![GitHub Streak](https://streak-stats.demolab.com?user=wonee1&theme=shades-of-purple&hide_border=true)
-
-
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=wonee1&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true&rank_icon=default)
+![GitHub Streak](https://streak-stats.demolab.com?user=wonee1&theme=shades-of-purple&hide_border=true)
 
 </div>
-
