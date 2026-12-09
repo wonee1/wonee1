@@ -15,6 +15,11 @@ AWS를 활용한 클라우드 배포와 인프라 운영에 관심을 가지고 
 ⭐ **Hybrid Cloud DR** (IaC, DR 자동화): <https://github.com/KTCloudAlpaca>  
 온프레미스 Kubernetes와 AWS를 연결한 재해 복구 시스템, Terraform 기반 페일오버와 페일백 자동화  
 `Terraform` `AWS` `Kubernetes` `CloudWatch` `EventBridge` `CodeBuild` `SSM`
+
+⭐ **Hybrid Multi-Cloud Recovery** (Monitoring): <https://github.com/KTCloudElderberry>  
+AWS·온프레미스와 분리된 KT Cloud 관제에서 장애를 감지해 진단·복구 엔진과 연동, 실제 AWS 장애를 1분 30초 만에 감지  
+`Prometheus` `Grafana` `Alertmanager` `Blackbox Exporter` `Tailscale`
+
  
 ⭐ **Bookmoa CI/CD** (Jenkins, GKE): <https://github.com/wonee1/BookMoa>  
 GitHub Push부터 Docker 빌드, GKE 배포까지 이어지는 CI/CD 파이프라인 구축  
