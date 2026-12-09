@@ -115,7 +115,11 @@ GitHub Push부터 Docker 빌드, GKE 배포까지 이어지는 CI/CD 파이프�
 
 ## Algorithm ✍️
 
+<div align="center">
+
 [![Solved.ac Profile](https://mazassumnida.wtf/api/v2/generate_badge?boj=akfkxkd)](https://solved.ac/akfkxkd/)
+
+</div>
 
 ## GitHub Activity 📊
 
