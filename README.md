@@ -27,18 +27,30 @@ GitHub Push부터 Docker 빌드, GKE 배포까지 이어지는 CI/CD 파이프�
  
  
 ## Backend & Frontend Project 👩‍💻
- 
-⭐ Ne(o)rdinary Hackathon (back-end): <https://github.com/Ne-o-rdinary-Hackathon-7th-Team-C/team-c-api-server>
- 
-⭐ UMC 7th Demoday HomeMaster (back-end): <https://github.com/UMC-Master/backend>
- 
-⭐ geotdam project (full-stack): <https://github.com/geotdam>
- 
-⭐ Good-LuckyNews project (back-end, AWS 배포): <https://github.com/Good-LuckyNews/BE>
- 
-⭐ PuppySense project (AI/back-end): <https://github.com/oculo0204/AppliedAI3> <https://github.com/wonee1/Puppysense_BE>
- 
-⭐ FitLink (full-stack): <https://github.com/FitLink-project>
+
+⭐ **Ne(o)rdinary Hackathon** (back-end): <https://github.com/Ne-o-rdinary-Hackathon-7th-Team-C/team-c-api-server>  
+Ne(o)rdinary 해커톤 7기 C팀 API 서버 개발  
+`Node.js`
+
+⭐ **UMC 7th Demoday HomeMaster** (back-end): <https://github.com/UMC-Master/backend>  
+생활 꿀팁 공유 플랫폼 백엔드, 데모데이 69팀 중 9위  
+`Node.js` `Express` `Prisma` `MySQL` `AWS S3`
+
+⭐ **geotdam** (full-stack): <https://github.com/geotdam>  
+경로 추천 앱, 프론트, 백엔드 개발과 인프라 설계 참여  
+`Node.js` `React`
+
+⭐ **Good-LuckyNews** (back-end, AWS 배포): <https://github.com/Good-LuckyNews/BE>  
+백엔드 API 개발 및 AWS 배포  
+`Java` `Spring Boot` `AWS`
+
+⭐ **PuppySense** (AI/back-end): <https://github.com/oculo0204/AppliedAI3> · <https://github.com/wonee1/Puppysense_BE>  
+강아지 표정 기반 감정 분석 AI, 과적합 개선으로 테스트 정확도 약 85%  
+`Python` `Flask` `TensorFlow` `EfficientNetB4` `GCP` `Nginx`
+
+⭐ **FitLink** (full-stack): <https://github.com/FitLink-project>  
+국민체육진흥공단 공공데이터 경진대회 출품, 공공데이터 기반 체육시설 지도 서비스  
+`Java` `Spring Boot` `React` `TMAP API`
  
 ---
 
