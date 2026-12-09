@@ -113,8 +113,10 @@ GitHub Push부터 Docker 빌드, GKE 배포까지 이어지는 CI/CD 파이프�
 <a href="https://studycodinging.tistory.com/"><img src="https://img.shields.io/badge/Tistory-000000?style=for-the-badge&logo=Tistory&logoColor=white"></a> <img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white"/>
 
 
----
 
+## Algorithm ✍️
+
+---
 
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=akfkxkd)](https://solved.ac/akfkxkd/)  
 
@@ -131,5 +133,8 @@ GitHub Push부터 Docker 빌드, GKE 배포까지 이어지는 CI/CD 파이프�
 ## GitHub Activity 📊
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=wonee1&theme=shades-of-purple&hide_border=true)
+
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=wonee1&theme=dracula&hide_border=true)
 
 
